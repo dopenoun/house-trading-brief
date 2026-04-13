@@ -328,6 +328,7 @@
   <div class="brand-mark">The House × Trading</div>
   <button class="tab-btn active" onclick="showTab('brief', this)">The Brief</button>
   <button class="tab-btn" onclick="showTab('radar', this)">On The Radar</button>
+  <button class="tab-btn" onclick="showTab('reviews', this)">Agent Reviews</button>
 </nav>
 
 <!-- ===== TAB: BRIEF ===== -->
@@ -690,6 +691,204 @@
   <div class="footer" style="margin-top:48px;">
     <div class="dope">dope.remembers</div>
     <p>Research only. All tools listed are MIT or Apache-2.0 licensed.<br>soul_memory.py: github.com/dopenoun/soul-memory (MIT)</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ===== TAB: REVIEWS ===== -->
+<div id="tab-reviews" class="tab-page">
+<div class="page">
+
+  <div class="radar-masthead">
+    <div class="brand">Agent Reviews — Multi-Model Evaluation</div>
+    <h1>What the models<br><span>actually said.</span></h1>
+    <div class="subtitle">Frontier model stress-tests of the architecture — April 2026</div>
+  </div>
+
+  <div class="insight-block">
+    <div class="ib-label">⚙️ Why this is public</div>
+    <blockquote>Confidence is publishing the criticism alongside the pitch.</blockquote>
+    <p class="ib-body">This is part of the ZHC improvement loop. Every frontier model that reviews the architecture adds signal. Cross-model consensus becomes Beads tasks. Disagreements between models are as valuable as agreements — they reveal where the claims are soft. Nothing cherry-picked.</p>
+  </div>
+
+  <div class="radar-grid">
+
+    <!-- GROK -->
+    <div class="radar-card">
+      <div class="radar-card-head">
+        <div class="rc-left">
+          <div class="rc-tag forecast">xAI · CEO Lens</div>
+          <div class="rc-title">Grok</div>
+          <div class="rc-sub">Strategic / Product review — April 2026</div>
+        </div>
+        <div class="phase-badge p2hi">Bullish</div>
+      </div>
+      <div class="radar-card-body">
+        <p>Read the architecture correctly. Called out the Scar Principle as "brilliant product thinking" that mirrors how elite human traders actually operate. Validated the compounding loop end-to-end: Telegram → TradingAgents → soul_memory → SCRIBE → LoRA → hot-swap.</p>
+
+        <div class="gem green">
+          <div class="gem-label">Pull quote</div>
+          <p>"Let's make the agent remember what hurt… and get paid for it."</p>
+        </div>
+
+        <div class="gem">
+          <div class="gem-label">Key agreements</div>
+          <p>Prediction markets as killer vertical — pure pattern + base-rate recall is pure edge. Local-first + MIT license creates a community flywheel. The integration surface between TradingAgents and The House is smaller than it looks.</p>
+        </div>
+
+        <div class="gem blue">
+          <div class="gem-label">Sharpest critique</div>
+          <p>Backtesting with memory replay is non-trivial. Replay must respect the exact state of the memory graph at each historical decision point — otherwise you're cheating. No shortcuts here.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHATGPT -->
+    <div class="radar-card">
+      <div class="radar-card-head">
+        <div class="rc-left">
+          <div class="rc-tag runtime">OpenAI · Senior Technical Advisor Lens</div>
+          <div class="rc-title">ChatGPT</div>
+          <div class="rc-sub">Architectural / Implementation review — April 2026</div>
+        </div>
+        <div class="phase-badge p2">Rigorous</div>
+      </div>
+      <div class="radar-card-body">
+        <p>The sharpest technical review of the three. Validated the core architectural decisions while calling out the gap between what the brief claims and what the current repo implements. This is the review that earns trust from serious collaborators.</p>
+
+        <div class="gem green">
+          <div class="gem-label">What it validated</div>
+          <p>Memory at Risk + PM is the correct integration point — minimizes contamination, makes effect measurable. Three-store split (vector + SQLite + Obsidian) is a sane separation of concerns. "Scar, not transcript" is the right mental model. Local-first is philosophically and operationally coherent.</p>
+        </div>
+
+        <div class="gem">
+          <div class="gem-label">Pull quote</div>
+          <p>"The architecture has teeth. The repo has promising bones. The main risk is not that the idea is bad — it is that you are currently mixing prototype semantics with platform claims."</p>
+        </div>
+
+        <div class="gem blue">
+          <div class="gem-label">Sharpest critique — brief is ahead of the repo</div>
+          <p>Nine-dimensional salience, provenance chain, trust tiers appear in the brief but are not fully implemented in current soul_memory.py. The live schema is simpler: raw_weight, identity_alignment, frequency_hits, compound_score, residue_type. Fine internally. Matters for serious external collaborators.</p>
+        </div>
+
+        <div class="gem purple">
+          <div class="gem-label">Biggest missing piece — typed trade-episode schema</div>
+          <p>Free-text memories aren't enough for trading. First-class typed objects needed: instrument, regime, catalyst, volatility bucket, liquidity bucket, realized PnL, max adverse excursion, whether the lesson was confirmed or falsified later.</p>
+        </div>
+
+        <div class="gem">
+          <div class="gem-label">Recommended build order</div>
+          <p>1. Freeze model stack — no LoRA yet. 2. Add typed trade-episode schema. 3. Memory only into Risk + PM. 4. Build replay backtests comparing repeated mistake rates and veto quality. 5. Add scar promotion/demotion rules. 6. Only then: Kronos as specialist forecaster, predict-rlm as deeper reasoning layer.</p>
+        </div>
+
+        <div class="gem blue">
+          <div class="gem-label">Recommended pitch reframe</div>
+          <p>"A memory-augmented risk layer for multi-agent trading systems, with scar-based recall and human-auditable state." Tighter. More defensible. Actually impressive.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- GEMINI -->
+    <div class="radar-card">
+      <div class="radar-card-head">
+        <div class="rc-left">
+          <div class="rc-tag forecast">Google · Technical Analysis</div>
+          <div class="rc-title">Gemini</div>
+          <div class="rc-sub">Architecture review — April 2026 · Note: misread the domain</div>
+        </div>
+        <div class="phase-badge p2" style="background:#1a1a2a;color:#9a7a4a;border-color:#3a3a1a;">Domain Confusion</div>
+      </div>
+      <div class="radar-card-body">
+        <p>Gemini read "house-trading-brief" and "The House" as a literal real estate trading platform. It produced a thorough, confident analysis of a product we didn't build — MLS APIs, RESO data dictionaries, machine-driven gentrification risk. Published as-is. No cherry-picking.</p>
+        <p>The misread is itself useful signal: the brief's language is ambiguous enough to mislead a frontier model. One sentence of clarification at the top of the brief would prevent this.</p>
+
+        <div class="gem">
+          <div class="gem-label">What's valid despite the confusion</div>
+          <p>Three architectural risks that apply regardless of domain: (1) Semantic drift — when the embedding model updates, old vectors may not retrieve correctly, requiring re-indexing. (2) Negative compounding — wrong lessons becoming ingrained, same concern Grok flagged differently. (3) Memory compression — as the vault grows, retrieval needs summarization layers, not just raw lookup. All three are real Phase 2 concerns for soul_memory.</p>
+        </div>
+
+        <div class="gem blue">
+          <div class="gem-label">Pull quote — accidentally correct</div>
+          <p>"Memory is the Moat. In a world where LLMs are becoming a commodity, the value will accrue to those who own the Experience and the State."</p>
+        </div>
+
+        <div class="gem purple">
+          <div class="gem-label">What this tells us about the brief</div>
+          <p>The opening needs one clarifying line: "This is a financial markets trading agent stack, not a real estate platform." The word 'house' is load-bearing in The House codex — but to an outside reader it reads literally. Fix this before broader distribution.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Cross-model consensus -->
+  <section style="margin-top:48px;">
+    <h2>Cross-Model Consensus → Beads Tasks</h2>
+    <p>Where two or more models independently agreed, it becomes a task. This is the signal filter.</p>
+    <div class="needs">
+      <div class="need-item">
+        <div class="need-dot green"></div>
+        <div>
+          <div class="need-title">Validated — memory at Risk + PM</div>
+          <p>Both models confirmed this is the correct integration point. Minimizes contamination, makes effect measurable. Build here first.</p>
+        </div>
+      </div>
+      <div class="need-item">
+        <div class="need-dot green"></div>
+        <div>
+          <div class="need-title">Validated — scar principle</div>
+          <p>Both confirmed "scar not transcript" is the right mental model for trading memory. Better than naive RAG history replay.</p>
+        </div>
+      </div>
+      <div class="need-item">
+        <div class="need-dot amber"></div>
+        <div>
+          <div class="need-title">Build — typed trade-episode schema</div>
+          <p>Biggest missing piece. First-class objects for market episodes: regime, catalyst, volatility bucket, realized PnL, max adverse excursion, lesson confirmed/falsified.</p>
+        </div>
+      </div>
+      <div class="need-item">
+        <div class="need-dot amber"></div>
+        <div>
+          <div class="need-title">Build — memory replay backtester</div>
+          <p>A vs B vs C harness. Baseline / baseline + memory / baseline + memory + scar-policy. Must respect exact memory state at each historical decision point.</p>
+        </div>
+      </div>
+      <div class="need-item">
+        <div class="need-dot amber"></div>
+        <div>
+          <div class="need-title">Build — scar promotion / demotion policy</div>
+          <p>Explicit rules: when does an observation become a durable scar, when does it decay, when is it revoked because market structure changed.</p>
+        </div>
+      </div>
+      <div class="need-item">
+        <div class="need-dot amber"></div>
+        <div>
+          <div class="need-title">Watch — semantic drift</div>
+          <p>When the embedding model updates, old vectors may not retrieve correctly. soul_memory Phase 2 needs a re-indexing strategy and a reference set for re-calibration. (Gemini, domain-confused but architecturally correct.)</p>
+        </div>
+      </div>
+      <div class="need-item">
+        <div class="need-dot amber"></div>
+        <div>
+          <div class="need-title">Fix — brief language ambiguity</div>
+          <p>"The House" and "house-trading-brief" read as real estate to an outside reader. One clarifying line at the top prevents this before broader distribution. Gemini's misread proved it.</p>
+        </div>
+      </div>
+      <div class="need-item">
+        <div class="need-dot red"></div>
+        <div>
+          <div class="need-title">Freeze — LoRA hot-swap (for now)</div>
+          <p>Don't multiply variables. Prove memory retrieval improves decisions with frozen models first. Only then consider fine-tuning. Otherwise you can't isolate the gain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer" style="margin-top:48px;">
+    <div class="dope">dope.remembers</div>
+    <p>Reviews published as-is. No cherry-picking. Loop stays open.<br>soul_memory.py: github.com/dopenoun/soul-memory (MIT)</p>
   </div>
 
 </div>
